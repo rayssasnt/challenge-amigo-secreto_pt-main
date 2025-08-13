@@ -7,7 +7,7 @@ Este projeto foi desenvolvido com as seguintes tecnologias:
 - HTML
 - CSS
 - JavaScript
-- 
+  
  Funcionalidades
 - Adicionar nomes de amigos.
 - Sortear aleatoriamente um amigo da lista.
